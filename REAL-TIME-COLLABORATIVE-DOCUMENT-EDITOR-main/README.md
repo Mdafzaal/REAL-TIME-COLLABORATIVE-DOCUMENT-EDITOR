@@ -2,13 +2,9 @@
 
 **COMPANY**: CODTECH IT SOLUTIONS
 
-**NAME**: Prajyot Prakash Deshpande
+**NAME**: Mohd Afzaal
 
-**INTERN ID**: CT08JIT
-
-**DOMAIN**: FULL STACK WEB DEVELOPMENT
-
-**BATCH DURATION**: JANUARY 5th,2025 to FEBRUARY 5th, 2025
+**Date**:August 14th, 2025 to September 29th, 2025
 
 **MENTOR NAME** : NEELA SANTHOSH KUMAR
 
